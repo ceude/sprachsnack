@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Moved to cudlabs.com</title>
+<meta name="robots" content="noindex">
+<script>
+/* Old ceude.github.io addresses now live on cudlabs.com */
+(function(){
+  var p=location.pathname.replace(/^\/+/,''),parts=p.split('/'),head=(parts[0]||'').toLowerCase(),rest=parts.slice(1).join('/');
+  var minis={cl:'CL',worldcup:'worldcup','borsa-pano':'borsa-pano',ninni:'ninni',hhbahn:'HHBahn',izin:'izin',usdtry:'usdtry'};
+  var to='https://cudlabs.com/';
+  if(head==='sprachsnack') to+='sprachsnack/'+(/privacy/i.test(rest)?'privacy.html':'');
+  else if(head==='sprachsnack-privacy') to+='sprachsnack/privacy.html';
+  else if(head==='balloon-baron') to+='balloon-baron/'+rest;
+  else if(minis[head]) to+='mini/'+minis[head]+'/'+rest;
+  else if(head==='') to+='';
+  location.replace(to+location.search+location.hash);
+})();
+</script>
+<meta http-equiv="refresh" content="1;url=https://cudlabs.com/">
+<link rel="canonical" href="https://cudlabs.com/">
+</head><body style="font:16px system-ui;padding:40px">Moved to <a href="https://cudlabs.com/">cudlabs.com/</a></body></html>
